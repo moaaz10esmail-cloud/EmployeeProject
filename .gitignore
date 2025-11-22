@@ -1,0 +1,17 @@
+bin/
+obj/
+*.user
+*.suo
+.vs/
+.vscode/
+*.dll
+*.exe
+*.pdb
+*.cache
+*.log
+appsettings.Development.json
+appsettings.Production.json
+*.db
+*.db-shm
+*.db-wal
+Migrations/
